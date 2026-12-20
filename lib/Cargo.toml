@@ -70,7 +70,7 @@ foreign-types = "0.3"
 # dependencies below are only required when certain features are enabled
 rumqttc = { version = "0.23", optional = true }
 env_logger = { version = "0.10", optional = true }
-actix-web = { version = "4.4", optional = true }
+actix-web = { version = "4.4", default-features = false, optional = true }
 actix-files = { version = "0.6", optional = true }
 arbitrary = { version = "1", optional = true, features = ["derive"] }
 arc-swap = "1.6.0"
